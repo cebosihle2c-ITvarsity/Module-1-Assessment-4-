@@ -1,0 +1,29 @@
+h1
+{
+    color: #505285;
+    font-family: sans-serif;
+    padding-left: 18px;
+  
+   
+}
+th{
+    font-weight: 800;
+    background-color: #505285;
+    color:#ffffff;
+}
+table{
+    font-family: Helvetica,sans-serif;
+    border-collapse: collapse;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #C4C227;
+    background-color: #7A7A5C;
+    color:#182EBA;
+}
+a:hover{
+    background-color: aqua;
+    color: #ffffff;  
+}
+p{
+     padding-left: 78px;
+}
